@@ -3,7 +3,7 @@
 
 # This is a simple python script
 
-print("Hello, World!")
+print("Hello, World!") # Example of printing something using print() function
 print("Arihaan yadav")
 
 # These are some variables and data types, such as string (str()), integer (int()), 
@@ -37,3 +37,4 @@ print(f"Hello, {name}!") # Example of f strings.
 # this_is_a_variable = "This is a variable with underscores." # This is an example of a 
 # variable name with underscores, which is a common convention in Python for naming variables.
 
+# Thank you!
